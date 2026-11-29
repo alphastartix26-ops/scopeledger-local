@@ -35,7 +35,7 @@ No scanner binaries, native runner, AI model, automated threat-feed synchronizat
 
 ## Explore before purchasing
 
-[Free synthetic exercise](demo/README.md) · [Synthetic executive report](samples/EXECUTIVE_V061.md) · [Risk-review checklist](docs/RISK_REVIEW_CHECKLIST.md) · [AI report contract notes](docs/AI_SECURITY_REVIEW.md)
+[Free synthetic exercise](demo/README.md) · [Synthetic executive report](samples/EXECUTIVE_V061.md) · [Risk-review checklist](docs/RISK_REVIEW_CHECKLIST.md) · [AI report contract notes](docs/AI_SECURITY_REVIEW.md) · [Trivy evidence review exercise](docs/TRIVY_EVIDENCE_REVIEW.md)
 
 The public exercise illustrates an earlier workflow and is not the paid application. All examples are synthetic, not customer results. Do not post confidential evidence in GitHub issues.
 
