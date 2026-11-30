@@ -2,7 +2,18 @@
 
 **Local Review Edition v0.9.2 · 단일 운영자 · 한국어 UI / 영문 보고서**
 
-[**Gumroad 구매 — 44달러 일회성**](https://alphastartix.gumroad.com/l/cbrtll) · [무료 합성 체험](demo/README.md) · [English](README.md)
+[**Gumroad 구매 — 44달러 일회성**](https://alphastartix.gumroad.com/l/cbrtll?utm_source=github&utm_medium=organic&utm_campaign=scopeledger_local&utm_content=readme_ko) · [무료 합성 체험](demo/README.md) · [English](README.md)
+
+## 어떤 업무에 적합한가요?
+
+| 필요한 업무 | 확인할 사항 |
+| --- | --- |
+| 이미 확보한 검사 보고서를 취합해 담당자·기한·검토 결과와 경영진 보고서를 관리 | 아래 포함 기능과 지원 범위 확인 |
+| 구매 전 위험 검토 흐름을 체험 | [무료 합성 체험](demo/README.md) — 실제 보안 데이터 입력 불필요 |
+| 검사기 실행, 자동 위협 피드, 여러 담당자의 중앙 협업 | 현 판매 에디션에는 미포함 |
+| 사내 정책상 로컬 HTML 실행 또는 암호화 저장 가능 여부가 불확실 | 검증 범위를 확인하고 실제 데이터 사용 전 합성 예시와 복원 시험 필요 |
+
+[구매자 지원 및 안전한 문의 방법](SECURITY.md)
 
 ## 2026-11-27 판매 현황
 
@@ -30,6 +41,6 @@
 
 실제 외부 검사기·버전별 보고서, Firefox/Safari, 모바일 및 기업 환경은 미검증입니다. 승인된 환경에서 합성 예시와 백업 복원을 먼저 확인하세요. 미관측·누락은 안전 판정이 아니며, HOLD/MANUAL REVIEW는 배포 승인·보안 인증이 아닙니다. 세션은 자동 저장되지 않고, 원본 파일과 내보낸 보고서는 별도 보호해야 합니다.
 
-[합성 보고서 예시](samples/EXECUTIVE_V061.md) · [검토 체크리스트](docs/RISK_REVIEW_CHECKLIST.md) · [AI 형식 설명](docs/AI_SECURITY_REVIEW.md) · [변경 이력](CHANGELOG.md)
+[합성 보고서 예시](samples/EXECUTIVE_V061.md) · [검토 체크리스트](docs/RISK_REVIEW_CHECKLIST.md) · [AI 형식 설명](docs/AI_SECURITY_REVIEW.md) · [Trivy 보고서 검토 예시](docs/TRIVY_EVIDENCE_REVIEW.md) · [변경 이력](CHANGELOG.md)
 
 공개 체험은 이전 워크플로 예시이며 실제 기업 결과가 아닙니다. 유료 실행본과 상용 원본 소스는 공개하지 않습니다. GitHub 이슈에 비밀 자료를 올리지 마세요.
