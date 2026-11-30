@@ -4,7 +4,18 @@
 
 `Local Review Edition v0.9.2` · `Korean UI / English reports` · `One named operator`
 
-[**Purchase the local edition — US$44 one-time**](https://alphastartix.gumroad.com/l/cbrtll) · [Free synthetic workflow exercise](demo/README.md) · [한국어](README.ko.md)
+[**Purchase the local edition — US$44 one-time**](https://alphastartix.gumroad.com/l/cbrtll?utm_source=github&utm_medium=organic&utm_campaign=scopeledger_local&utm_content=readme_en) · [Free synthetic workflow exercise](demo/README.md) · [한국어](README.ko.md)
+
+## Is this the right tool for your workflow?
+
+| Your task | Where to start |
+| --- | --- |
+| You already have scanner JSON/SARIF and need owners, review decisions and an English management report | [Check the included local workflow and limitations below](#included-workflow) |
+| You want to see how a finding becomes a review decision before buying | [Try the free synthetic exercise](demo/README.md) — no real data needed |
+| You need a scanner, live vulnerability feeds, a shared team platform or an English application interface | The current edition is not designed for that requirement |
+| You are unsure whether your environment can open local HTML and save encrypted backups | Read the [validation limits](#validation-and-limits); verify the sample and recovery before real use |
+
+[Support and safe reporting](SECURITY.md)
 
 ## Current availability — November 27, 2026
 
