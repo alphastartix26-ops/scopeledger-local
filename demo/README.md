@@ -11,10 +11,10 @@ This standalone, synthetic educational demonstration is separate from the commer
 
 The early commercial **Local Review Edition v0.9.2** is now listed for US$44 one-time (before applicable taxes). Before purchasing, read the [included scope and validation limits](../README.md). The app is for one named operator, with a Korean interface and English executive reports. It reviews supported existing evidence; it does not run external scanners or AI models. Windows browser UI and encrypted browser save/restore remain unverified; use an approved browser and test the included synthetic example and backup recovery before real work. The listing states a 14-day refund window and 30-day installation/defect support by receipt reply.
 
-[View the Gumroad product and current terms](https://alphastartix.gumroad.com/l/cbrtll) · [한국어 제품 안내](../README.ko.md)
+[View the Gumroad product and current terms](https://alphastartix.gumroad.com/l/cbrtll?utm_source=github&utm_medium=organic&utm_campaign=scopeledger_local&utm_content=synthetic_exercise) · [한국어 제품 안내](../README.ko.md)
 
-For questions about public documentation or the synthetic exercise, use [GitHub Issues](https://github.com/alphastartix26-ops/scopeledger-local/issues/new?template=evaluation.yml). Never attach private scan reports, credentials, client data or backup files. For paid-product support, use the purchase receipt.
+For questions about public documentation or the synthetic exercise, use [GitHub Issues](https://github.com/alphastartix26-ops/scopeledger-local/issues/new?template=evaluation.yml). Never attach private scan reports, credentials, client data or backup files. For paid-product support, use the purchase receipt. See [support and safe reporting](../SECURITY.md).
 
-No account or payment is required. Do not input real security information. GitHub source preview does not execute the HTML; local opening is needed. No scanner, exploit, network discovery, AI model, or paid application code is included.
+No account or payment is required for this free exercise. Do not input real security information. GitHub source preview does not execute the HTML; local opening is needed. No scanner, exploit, network discovery, AI model, or paid application code is included.
 
 The exercise HTML is provided for personal or internal evaluation and educational use. Keep the attribution and synthetic-data notice if shared. No commercial application license is granted.
